@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바위 협곡 마을 배경음악 후보</title>
+<style>
+:root{--bg:#1a1714;--fg:#f0e8df;--card:#262019;--mut:#a79a8c;--line:#3b322a;--hi:#e0a24a}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:system-ui,'Malgun Gothic',sans-serif;margin:0;padding:18px 14px 48px;max-width:720px;margin:auto;line-height:1.6}
+h1{font-size:21px;margin:0 0 4px}
+.sub{color:var(--mut);font-size:14px;margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.card.now{border-color:#4a4036}
+h2{font-size:17px;margin:0 0 2px}
+.tag{display:inline-block;font-size:12px;color:#20170d;background:var(--hi);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}
+.meta{color:var(--mut);font-size:13px;margin:2px 0 10px}
+audio{width:100%;margin-top:4px}
+.note{color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:26px;padding-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+th,td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left}
+th{color:var(--mut);font-weight:500}
+</style></head><body>
+
+<h1>바위 협곡 마을 배경음악 후보</h1>
+<p class="sub">2026-12-01 · 요청: "도입부는 좋은데 뒤에 평화로워진다, 도입부 같은 걸로 쭉 갔으면 좋겠다"</p>
+
+<div class="card now">
+  <h2>지금 게임에 들어간 곡</h2>
+  <p class="meta">music_canyon_2026b · 115초 · 뒤로 갈수록 밝아지는 부분이 있음</p>
+  <audio controls preload="none" src="current.mp3"></audio>
+</div>
+
+<div class="card">
+  <h2>후보 A<span class="tag">추천</span></h2>
+  <p class="meta">119초 · 92 BPM G단조 · 낮은 북과 첼로, 나무 피리 선율 · 셋 중 밝아지는 폭이 가장 작음</p>
+  <audio controls preload="none" src="canyon_a.mp3"></audio>
+</div>
+
+<div class="card">
+  <h2>후보 B</h2>
+  <p class="meta">121초 · 90 BPM · 손북과 콘트라베이스, 갈대 피리, 멀리서 모루 소리</p>
+  <audio controls preload="none" src="canyon_b.mp3"></audio>
+</div>
+
+<div class="card">
+  <h2>후보 C</h2>
+  <p class="meta">121초 · 94 BPM · 행진 북과 피치카토, 느린 현 선율 · 뒤가 가장 많이 밝아짐</p>
+  <audio controls preload="none" src="canyon_c.mp3"></audio>
+</div>
+
+<div class="note">
+  <p>세 곡 모두 프롬프트에 "끝까지 같은 어두운 무게, 밝아지지 않음, 장조로 풀리지 않음, 평화로운 중간부 없음"을 넣었어요.</p>
+  <p>20초 구간마다 잰 저음 비중(클수록 어둡고 무거움)이에요. 숫자가 덜 떨어질수록 도입부 분위기가 오래 갑니다.</p>
+  <table>
+    <tr><th>곡</th><th>처음</th><th>중간</th><th>끝</th></tr>
+    <tr><td>지금 곡</td><td>0.51</td><td>0.44</td><td>0.39</td></tr>
+    <tr><td>후보 A</td><td>0.41</td><td>0.33</td><td>0.27</td></tr>
+    <tr><td>후보 B</td><td>0.46</td><td>0.37</td><td>0.37</td></tr>
+    <tr><td>후보 C</td><td>0.39</td><td>0.30</td><td>0.19</td></tr>
+  </table>
+  <p>고른 번호를 알려 주시면 게임에 넣을게요. 전부 별로면 다시 뽑습니다.</p>
+</div>
+
+</body></html>
